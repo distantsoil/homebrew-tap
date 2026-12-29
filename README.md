@@ -3,7 +3,7 @@
 Install Kestrel on a Mac:
 
 ```
-brew install --cask distantsoil/kestrel/kestrel
+brew install --cask distantsoil/tap/kestrel
 ```
 
 This is updated automatically with each Kestrel release. The first version here will be 0.7.9.
