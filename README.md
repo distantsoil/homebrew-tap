@@ -1,4 +1,4 @@
-# Homebrew tap for Kestrel and ColdSteel
+# Homebrew tap for Kestrel, ColdSteel and nudlr
 
 ## Kestrel
 
@@ -21,3 +21,13 @@ brew install --cask distantsoil/tap/coldsteel
 ```
 
 ColdSteel can also update itself from **Settings > About**. Its source is at [github.com/distantsoil/ColdSteel](https://github.com/distantsoil/ColdSteel).
+
+## nudlr
+
+Prepare a stock Hyundai, Kia or Genesis infotainment update USB. Install it on a Mac:
+
+```
+brew install --cask distantsoil/tap/nudlr
+```
+
+This is updated automatically with each nudlr release. Its source is at [github.com/distantsoil/nudlr](https://github.com/distantsoil/nudlr).
