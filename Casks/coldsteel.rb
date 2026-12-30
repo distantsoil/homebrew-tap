@@ -1,9 +1,9 @@
 cask "coldsteel" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.3.2"
-  sha256 arm:   "241636b3dafa7c39dbefa3c13a6c5d99134cfaa361b0e9bbcaf690bb79662c5b",
-         intel: "8e346a3d976082237e6c214dc9e7327e2da03b273b7d984f02352199f6c6e31f"
+  version "0.3.3"
+  sha256 arm:   "3c01fa47921094c4255ae246795f25ac732b83a580a25829221454e66a3692c1",
+         intel: "36895c5765ea293e3cda2cadda39ea28d1d39375207abc7d9a280e82785f1b33"
 
   url "https://github.com/distantsoil/ColdSteel/releases/download/v#{version}/coldsteel-macos-#{arch}.dmg"
   name "ColdSteel"
