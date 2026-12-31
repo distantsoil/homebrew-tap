@@ -1,6 +1,6 @@
 cask "nudlr" do
-  version "0.1.8"
-  sha256 "bb115bc1b02f0407981d3a5a31cef7d070ee23ef4e03711efc4372f28f9cf197"
+  version "0.1.9"
+  sha256 "eee4731550777b402c6498173f4024a32cb26b38a0ca3a7e7b7a6813fd06bcde"
 
   url "https://github.com/distantsoil/nudlr/releases/download/v#{version}/nudlr-macos-universal.dmg"
   name "nudlr"
